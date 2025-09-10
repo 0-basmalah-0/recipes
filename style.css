@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..800&display=swap');
+body{
+     font-family: "Funnel Display", sans-serif;
+     max-width: 100svw;
+     height: 100svh;
+}
+header{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: cadetblue;
+    color:aliceblue;
+    font-size: 20px;
+}
+form input{
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+}
+form button{
+    padding: 10px;
+    border-radius: 10px;
+    border:none;
+    background-color: rgba(165, 88, 100, 0.875)
+    ;
+    color: aliceblue;
+    cursor:pointer;
+}
+/*---*/
+#tags {
+    padding :10px;
+    background-color: lightpink;
+    display: flex;
+    flex-wrap: wrap;
+    gap :10px;
+
+}
+.tag{
+    padding:5px 7px;
+    background-color: black;
+    color: aliceblue;
+    border-radius: 10px;
+}
+.tag:hover {
+    box-shadow: 1px 1px 10px rgb(106, 33, 174);
+    cursor :pointer;
+    transform :scale (0.9)
+}
+#recipes{
+    padding :10px;
+    background-color: lightpink;
+    display: grid;
+    gap:10px;
+    grid-template-columns:repeat(auto-fill,minmax(300px,1fr));
+}
+.recipe{
+    padding:10px;
+    background-color: beige;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(7, 6, 6, 0.616);
+}
+img {
+    width: 100%;
+}
+.recipe button{
+    padding: 9px 20px;
+    border-radius: 10px;
+    border: none;
+    color: white;
+    background-color:rgb(144, 112, 70);
+    cursor: pointer;
+}
+.recipe button:hover{
+    background-color: black;
+}
+.rating span {
+    padding :3px 5px;
+    background-color:rgba(5, 118, 5, 0.637) ;
+    border-radius: 10px;
+    color: aliceblue;
+}
+
+@media (max-width: 780px) {
+    header{
+        flex-direction: column;
+    }
+    #tags{
+        display: none;
+    }
+    
+}
